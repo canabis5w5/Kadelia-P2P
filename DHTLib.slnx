@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Элементы решения/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="DHTLib/DHTLib.vcxproj" />
+  <Project Path="DHTTest/DHTTest.vcxproj" />
+</Solution>

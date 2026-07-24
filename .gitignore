@@ -1,0 +1,10 @@
+# Фильтры для Visual Studio
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+*.db
+*.opendb
